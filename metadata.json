@@ -1,0 +1,5 @@
+{
+  "name": "Copy of paldovending",
+  "description": "A real-time vending machine monitoring system simulating IR sensor inputs and visualizing inventory levels.",
+  "requestFramePermissions": []
+}
